@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pr-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>nacionalidade</title>
+
+    <style>
+        body{
+
+            background-color: rgb(200, 200, 240);
+            color: rgb(86, 69, 134);
+            font-family: 'Times New Roman', Times, serif;
+            font-size: medium;
+
+        }
+    </style>
+</head>
+<body>
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    
+    <h1> verificador de nacionalidade</h1>
+      pais de oridem: <input type="text" name="nacion" id="nacio"> km/h
+      <input type="button" value="verificador" onclick="nacionalidade()">
+    <div id = 'res'></div>
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script>
+     function nacionalidade(){
+        var txtv = document.querySelector('input#nacio')
+        var res= document.querySelector('div#res')
+         var pais = txtv.value.trim()
+        
+
+        res.innerHTML = `<p>Sua nacionalidade é <strong>${pais}</strong>.</p>`;
+
+            if (pais.toLowerCase() !== 'brasil') {
+                res.innerHTML += `<p style="color: red;
+                  font-size : 20px;
+                  border: 2px solid red;
+                  padding : 10px
+">🌍 Você é estrangeiro(a)!"
+                    </p>`;
+                 } else {
+                res.innerHTML += `<p style="color: green;
+                font-size : 20px;
+                border : 2px solid green;
+                padding : 10px
+                ">🇧🇷 Você é brasileiro(a)!</p>`;
+                confetti({
+         particleCount: 100,
+            spread: 70,
+            origin: { y: 0.6 },
+});
+            }
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,33 @@
+body{
+background-color: rgb(54, 54, 151);
+font: normal 15px Arial;
+}
+header{
+    color: white;
+    text-align: center;
+}
+#foto {
+    display: block;
+    margin: 15px auto;
+    width: 250px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+}
+
+
+
+section{
+background-color: beige;
+border-radius: 10px;
+padding: 15px;
+width: 500px;
+margin: auto;
+text-align: center;
+box-shadow: 5px 5px 10px rgb(139, 138, 138);
+
+}
+footer{
+    color: antiquewhite;
+    text-align: center;
+    font-style: italic;
+}
